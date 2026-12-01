@@ -109,12 +109,12 @@
         {
           "rot": "Terminal · do the task through Playwright MCP",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode ver-como-agente.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode ver-como-agente.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · the same, without waiting for the list",
           "icone": "relogio",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode ver-como-agente.mjs --sem-esperar; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode ver-como-agente.mjs --sem-esperar; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -139,12 +139,12 @@
         {
           "rot": "Terminal · snapshot of one of your sites",
           "icone": "lupa",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode ver-como-agente.mjs https://ARCKHÉ AI/; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode ver-como-agente.mjs https://ARCKHÉ AI/; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · connect to Claude Code and Codex",
           "icone": "chip",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode configurar.mjs && claude mcp get playwright; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode configurar.mjs && claude mcp get playwright; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -156,7 +156,7 @@
           },
           {
             "rot": "Connect to the agent (10/19/2026)",
-            "html": "<pre>Chromium do kit: chromium-1248/chrome-linux-arm64/chrome\nescrevi kit/pw-config.json e kit/.mcp.json (servidores: playwright, devtools)\n\n# Codex: cole em ~/.codex/config.toml se quiser os mesmos servidores lá\n[mcp_servers.playwright]\ncommand = \"~/projetos/formacao-webmcp-navegador-v72/kit/node_modules/.bin/playwright-mcp\"\nargs = [\"--config\", \"~/projetos/formacao-webmcp-navegador-v72/kit/pw-config.json\"]\n\n[mcp_servers.devtools]\ncommand = \"~/projetos/formacao-webmcp-navegador-v72/kit/node_modules/.bin/chrome-devtools-mcp\"\nargs = [\"--headless\", \"--isolated\", \"--executablePath\", \"~/.cache/ms-playwright/chromium-1248/chrome-linux-arm64/chrome\", \"--no-usage-statistics\", \"--no-performance-crux\", \"--chromeArg=--no-sandbox\"]\n\nplaywright:\n  Scope: Project config (shared via .mcp.json)\n  Status: ⏸ Pending approval (run `claude` to approve)\n  Type: stdio\n  Command: ~/projetos/formacao-webmcp-navegador-v72/kit/node_modules/.bin/playwright-mcp\n  Args: --config ~/projetos/formacao-webmcp-navegador-v72/kit/pw-config.json\n\nTo remove this server, run: claude mcp remove playwright -s project\nsaída: 0</pre><p><code>configurar.mjs</code> writes <code>kit/.mcp.json</code> (Claude Code, project scope) and prints the Codex snippet (in the capture, <code>~</code> abbreviates the path; the script prints the absolute path, which is what Codex needs), which you paste into <code>~/.codex/config.toml</code> if you want. A project server stays \"Pending approval\" until you open <code>claude</code> inside <code>kit/</code> and approve it; after that, <code>/mcp</code> shows the server connected (that step was not captured).</p>"
+            "html": "<pre>Chromium do kit: chromium-1248/chrome-linux-arm64/chrome\nescrevi kit/pw-config.json e kit/.mcp.json (servidores: playwright, devtools)\n\n# Codex: cole em ~/.codex/config.toml se quiser os mesmos servidores lá\n[mcp_servers.playwright]\ncommand = \"~/projetos/arckhe-formacao-webmcp-navegador-v72/kit/node_modules/.bin/playwright-mcp\"\nargs = [\"--config\", \"~/projetos/arckhe-formacao-webmcp-navegador-v72/kit/pw-config.json\"]\n\n[mcp_servers.devtools]\ncommand = \"~/projetos/arckhe-formacao-webmcp-navegador-v72/kit/node_modules/.bin/chrome-devtools-mcp\"\nargs = [\"--headless\", \"--isolated\", \"--executablePath\", \"~/.cache/ms-playwright/chromium-1248/chrome-linux-arm64/chrome\", \"--no-usage-statistics\", \"--no-performance-crux\", \"--chromeArg=--no-sandbox\"]\n\nplaywright:\n  Scope: Project config (shared via .mcp.json)\n  Status: ⏸ Pending approval (run `claude` to approve)\n  Type: stdio\n  Command: ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit/node_modules/.bin/playwright-mcp\n  Args: --config ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit/pw-config.json\n\nTo remove this server, run: claude mcp remove playwright -s project\nsaída: 0</pre><p><code>configurar.mjs</code> writes <code>kit/.mcp.json</code> (Claude Code, project scope) and prints the Codex snippet (in the capture, <code>~</code> abbreviates the path; the script prints the absolute path, which is what Codex needs), which you paste into <code>~/.codex/config.toml</code> if you want. A project server stays \"Pending approval\" until you open <code>claude</code> inside <code>kit/</code> and approve it; after that, <code>/mcp</code> shows the server connected (that step was not captured).</p>"
           }
         ]
       }
@@ -268,7 +268,7 @@
       "links": [
         {
           "t": "Course kit: ver-como-agente.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/blob/main/kit/ver-como-agente.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/blob/main/kit/ver-como-agente.mjs",
           "icone": "arquivo"
         },
         {
@@ -283,7 +283,7 @@
         },
         {
           "t": "Course 0, lesson 2: what the agent sees",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         }
       ]

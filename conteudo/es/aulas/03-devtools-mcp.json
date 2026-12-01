@@ -107,12 +107,12 @@
         {
           "rot": "Terminal · consola y red de la página del kit",
           "icone": "lupa",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode devtools.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode devtools.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · corregir en una copia y comprobar",
           "icone": "check",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nE=${TMPDIR:-/tmp}/kit3-aula3; rm -rf \"$E\"; cp -r site \"$E\"\necho '{\"texto\": \"Revisêo básica com 10% de desconto em novembro.\"}' > \"$E/promocoes.json\"\nSITE=\"$E\" node devtools.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nE=${TMPDIR:-/tmp}/kit3-aula3; rm -rf \"$E\"; cp -r site \"$E\"\necho '{\"texto\": \"Revisêo básica com 10% de desconto em novembro.\"}' > \"$E/promocoes.json\"\nSITE=\"$E\" node devtools.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -237,7 +237,7 @@
       "links": [
         {
           "t": "Kit del curso: devtools.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/blob/main/kit/devtools.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/blob/main/kit/devtools.mjs",
           "icone": "arquivo"
         },
         {
@@ -247,7 +247,7 @@
         },
         {
           "t": "Curso 1 de la formación: servidor MCP de tu servicio (revisión 2026-07-28)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         }
       ]

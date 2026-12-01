@@ -1,4 +1,4 @@
-cd ~/projetos/formacao-webmcp-navegador-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit
 mkdir -p resultados; node servir.mjs & SRV=$!; sleep 1
 node configurar.mjs > /dev/null
 claude -p "$(node prompt-agente.mjs bateria.json)" --mcp-config .mcp.json --strict-mcp-config \

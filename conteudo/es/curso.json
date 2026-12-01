@@ -1,7 +1,7 @@
 {
   "id": "formacao-webmcp-navegador-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
   "nome": "Agentes de navegador: probar el sitio como lo ve el agente",
   "sub": "Formación WebMCP · curso 3",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Curso 3 de 6",
     "texto": "El kit de este curso: el sitio de ejemplo, el Playwright MCP, el Chrome DevTools MCP y la batería de tareas. Todo en 127.0.0.1, probado el 19/10/2026.",
     "link": "Abrir la carpeta kit/ en GitHub",
-    "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/tree/main/kit"
   },
-  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · Formación WebMCP, curso 3 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/tree/main/kit\">kit del curso en GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · Formación WebMCP, curso 3 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/tree/main/kit\">kit del curso en GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formación WebMCP · curso 3 de 6 · 8 clases",

@@ -113,7 +113,7 @@
         {
           "rot": "Terminal · ejecutar la batería",
           "icone": "robo",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode rodar-bateria.mjs bateria.json; echo \"saída: $?\"\nhead -n 1 resultados/bateria.jsonl"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode rodar-bateria.mjs bateria.json; echo \"saída: $?\"\nhead -n 1 resultados/bateria.jsonl"
         }
       ],
       "saida": {
@@ -134,7 +134,7 @@
         {
           "rot": "Terminal · tu agente ejecuta la batería",
           "icone": "chip",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nmkdir -p resultados; node servir.mjs & SRV=$!; sleep 1\nnode configurar.mjs > /dev/null\nclaude -p \"$(node prompt-agente.mjs bateria.json)\" --mcp-config .mcp.json --strict-mcp-config \\\n  --allowedTools \"mcp__playwright__browser_navigate mcp__playwright__browser_snapshot mcp__playwright__browser_type mcp__playwright__browser_select_option mcp__playwright__browser_click mcp__playwright__browser_wait_for\" \\\n  > resultados/agente.jsonl; echo \"claude: saída $?\"\nkill $SRV\nnode conferir-resultados.mjs resultados/agente.jsonl bateria.json; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nmkdir -p resultados; node servir.mjs & SRV=$!; sleep 1\nnode configurar.mjs > /dev/null\nclaude -p \"$(node prompt-agente.mjs bateria.json)\" --mcp-config .mcp.json --strict-mcp-config \\\n  --allowedTools \"mcp__playwright__browser_navigate mcp__playwright__browser_snapshot mcp__playwright__browser_type mcp__playwright__browser_select_option mcp__playwright__browser_click mcp__playwright__browser_wait_for\" \\\n  > resultados/agente.jsonl; echo \"claude: saída $?\"\nkill $SRV\nnode conferir-resultados.mjs resultados/agente.jsonl bateria.json; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -252,12 +252,12 @@
       "links": [
         {
           "t": "Kit del curso: rodar-bateria.mjs y bateria.json",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/blob/main/kit/rodar-bateria.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/blob/main/kit/rodar-bateria.mjs",
           "icone": "arquivo"
         },
         {
           "t": "Formación LOOP-R Ingeniería: verificación y evals",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         },
         {

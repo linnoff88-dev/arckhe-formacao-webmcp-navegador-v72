@@ -122,12 +122,12 @@
         {
           "rot": "Terminal · conferir o contrato completo",
           "icone": "check",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode conferir-contrato.mjs contratos/exemplo.md; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode conferir-contrato.mjs contratos/exemplo.md; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · conferir o contrato vago",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode conferir-contrato.mjs contratos/vago.md; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode conferir-contrato.mjs contratos/vago.md; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -245,12 +245,12 @@
       "links": [
         {
           "t": "Kit do curso: conferir-contrato.mjs e contratos/",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/tree/main/kit/contratos",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/tree/main/kit/contratos",
           "icone": "arquivo"
         },
         {
           "t": "Formaçêo LOOP-R Engenharia: verificaçêo e evals a fundo",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         }
       ]

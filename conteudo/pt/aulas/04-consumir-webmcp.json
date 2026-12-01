@@ -117,12 +117,12 @@
         {
           "rot": "Terminal · com a API (flag de teste)",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode consumir.mjs nativo; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode consumir.mjs nativo; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · sem a API",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode consumir.mjs sem; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode consumir.mjs sem; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -147,7 +147,7 @@
         {
           "rot": "Terminal · origens e iframes",
           "icone": "portao",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode origens.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode origens.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Trecho de kit/site/vitrine.html",
@@ -295,17 +295,17 @@
         },
         {
           "t": "Kit do curso: consumir.mjs e origens.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/tree/main/kit",
           "icone": "pasta"
         },
         {
           "t": "Curso 2 da formaçêo: WebMCP no seu site (registrar ferramentas)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         },
         {
           "t": "Curso 4 da formaçêo: segurança e confiança entre site e agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "escudo"
         }
       ]

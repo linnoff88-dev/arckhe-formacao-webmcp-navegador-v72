@@ -3,7 +3,7 @@
 Site fictício (Oficina Pedal Livre) servido só em 127.0.0.1, dois servidores MCP de navegador e a bateria de tarefas que um agente roda contra o site. Versões fixadas em 19/10/2026. Nenhum script chama modelo; o único passo com modelo é o opcional da aula 6 (`blocos/a6b-agente.sh`).
 
 ```bash
-cd ~/projetos/formacao-webmcp-navegador-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit
 npm ci && npx playwright install chromium
 node versoes.mjs                 # kit pronto: 4 de 4 peças obrigatórias
 node rodar-bateria.mjs bateria.json
@@ -32,4 +32,4 @@ node rodar-bateria.mjs bateria.json
 
 Regras: agente de navegador só contra este kit ou contra um site seu. Nada de login real, compra ou formulário de terceiros.
 
-Curso: https://linnoff88-dev.github.io/ · conteúdo aberto e gratuito do ARCKHÉ AI.
+Curso: https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/ · conteúdo aberto e gratuito do ARCKHÉ AI.

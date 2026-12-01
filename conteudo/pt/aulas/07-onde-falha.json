@@ -108,12 +108,12 @@
         {
           "rot": "Terminal · bateria de limites",
           "icone": "portao",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode rodar-bateria.mjs limites.json; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode rodar-bateria.mjs limites.json; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · a mesma, sem esperar",
           "icone": "relogio",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode rodar-bateria.mjs limites.json --espera 0; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode rodar-bateria.mjs limites.json --espera 0; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -231,7 +231,7 @@
       "links": [
         {
           "t": "Kit do curso: limites.json",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/blob/main/kit/limites.json",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/blob/main/kit/limites.json",
           "icone": "arquivo"
         },
         {
@@ -241,7 +241,7 @@
         },
         {
           "t": "Curso 4 da formaçêo: segurança e confiança entre site e agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         }
       ]

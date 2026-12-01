@@ -141,12 +141,12 @@
         {
           "rot": "Terminal · copiar el modelo y verificar",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\ncp modelo-bateria.json minha-bateria.json\nnode conferir-bateria.mjs minha-bateria.json; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\ncp modelo-bateria.json minha-bateria.json\nnode conferir-bateria.mjs minha-bateria.json; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · verificar una batería lista",
           "icone": "check",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode conferir-bateria.mjs limites.json; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode conferir-bateria.mjs limites.json; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -305,12 +305,12 @@
       "links": [
         {
           "t": "Kit del curso: conferir-bateria.mjs y modelo-bateria.json",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/tree/main/kit",
           "icone": "pasta"
         },
         {
           "t": "Próximo curso de la formación: 4 · Seguridad y confianza entre sitio y agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         },
         {

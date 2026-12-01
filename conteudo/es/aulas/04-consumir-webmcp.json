@@ -117,12 +117,12 @@
         {
           "rot": "Terminal · con la API (flag de prueba)",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode consumir.mjs nativo; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode consumir.mjs nativo; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · sin la API",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode consumir.mjs sem; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode consumir.mjs sem; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -147,7 +147,7 @@
         {
           "rot": "Terminal · orígenes e iframes",
           "icone": "portao",
-          "conteudo": "cd ~/projetos/formacao-webmcp-navegador-v72/kit\nnode origens.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-navegador-v72/kit\nnode origens.mjs; echo \"saída: $?\""
         },
         {
           "rot": "Fragmento de kit/site/vitrine.html",
@@ -295,17 +295,17 @@
         },
         {
           "t": "Kit del curso: consumir.mjs y origens.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-navegador-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72/tree/main/kit",
           "icone": "pasta"
         },
         {
           "t": "Curso 2 de la formación: WebMCP en tu sitio (registrar herramientas)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "seta"
         },
         {
           "t": "Curso 4 de la formación: seguridad y confianza entre sitio y agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/
           "icone": "escudo"
         }
       ]
