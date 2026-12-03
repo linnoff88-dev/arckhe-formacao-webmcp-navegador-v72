@@ -7,10 +7,10 @@
         - /url: https://ARCKHÉ.vip
         - img "ARCKHÉ.VIP" [ref=e5]
         - generic [ref=e6]: Participe da Comunidade
-      - link "ARCKHÉ.PRO Assine o ARCKHÉ.PRO" [ref=e7] [cursor=pointer]:
-        - /url: https://ARCKHÉ.pro
-        - img "ARCKHÉ.PRO" [ref=e8]
-        - generic [ref=e9]: Assine o ARCKHÉ.PRO
+      - link "ARCKHÉ AI Assine o ARCKHÉ AI" [ref=e7] [cursor=pointer]:
+        - /url: https://ARCKHÉ AI
+        - img "ARCKHÉ AI" [ref=e8]
+        - generic [ref=e9]: Assine o ARCKHÉ AI
       - generic [ref=e10]:
         - heading "ARCKHÉ AI Portal ARCKHÉ" [level=1] [ref=e11]
         - paragraph [ref=e12]: "Aprenda Inteligência Artificial na prática: cursos, agentes, automaçêo e comunidade"
