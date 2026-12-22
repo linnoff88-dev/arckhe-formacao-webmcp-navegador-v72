@@ -1,28 +1,32 @@
-[![arckhe-formacao-webmcp-navegador-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/guia/)
-
 # arckhe-formacao-webmcp-navegador-v72 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-formacao-webmcp-navegador-v72](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/guia/](https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `aulas/` | Conteúdo publicado |
-| `conteudo/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
-| `kit/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `PLANO.md`
+- `assets`
+- `aulas`
+- `conferir.py`
+- `conteudo`
+- `en`
+- `es`
+- `gerar.py`
+- `guia`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N8)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-formacao-webmcp-navegador-v72/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72)
+Outros projetos do núcleo **N8** — ARCKHÉ SEO / AEO/GEO (visibilidade nas IAs públicas):
+
+- [formacao-seo](https://linnoff88-dev.github.io/arckhe-formacao-seo/guia/)
+- [formacao-seo-agentes-v72](https://linnoff88-dev.github.io/arckhe-formacao-seo-agentes-v72/guia/)
+- [formacao-seo-conteudo-v72](https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-formacao-webmcp-navegador-v72](https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72)
+ARCKHÉ AI · [arckhe-formacao-webmcp-navegador-v72](https://github.com/linnoff88-dev/arckhe-formacao-webmcp-navegador-v72)
